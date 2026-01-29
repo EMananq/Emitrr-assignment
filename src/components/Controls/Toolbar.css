@@ -1,0 +1,85 @@
+/* Toolbar Styles */
+.toolbar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--bg-elevated);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    z-index: 50;
+}
+
+.toolbar__title {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-primary);
+    margin-right: 16px;
+    padding-right: 16px;
+    border-right: 1px solid var(--bg-elevated);
+}
+
+.toolbar__group {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.toolbar__divider {
+    width: 1px;
+    height: 24px;
+    background: var(--bg-elevated);
+    margin: 0 8px;
+}
+
+.toolbar__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    transition: all var(--transition-fast);
+    white-space: nowrap;
+}
+
+.toolbar__btn:hover:not(:disabled) {
+    background: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+.toolbar__btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.toolbar__btn--primary {
+    background: var(--accent-action);
+    color: white;
+}
+
+.toolbar__btn--primary:hover:not(:disabled) {
+    background: #2563eb;
+    color: white;
+}
+
+.toolbar__btn-icon {
+    font-size: 14px;
+}
+
+/* Keyboard hints */
+.toolbar__hint {
+    font-size: 10px;
+    padding: 2px 4px;
+    background: var(--bg-elevated);
+    border-radius: 3px;
+    margin-left: 4px;
+}
